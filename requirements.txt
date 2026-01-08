@@ -1,0 +1,27 @@
+# Japanese Pronunciation Trainer - Mini Version
+# =============================================
+
+# Core audio processing
+librosa>=0.10.0
+numpy>=1.24.0
+soundfile>=0.12.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Web interface
+streamlit>=1.28.0
+
+# OpenAI API (GPT-5-mini vision for feedback)
+openai>=1.50.0
+
+# Deepgram API (Speech-to-text via WebSocket)
+websocket-client>=1.6.0
+
+# Japanese text processing (kanji to kana)
+fugashi>=1.3.0
+unidic-lite>=1.0.8
+
+# Phonetic transcription (IPA)
+allosaurus>=1.0.2
+torch>=2.0.0
